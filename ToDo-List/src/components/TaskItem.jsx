@@ -41,7 +41,7 @@ export default function TaskItem({ task, onDelete, onToggle, onEdit }) {
         )}
       </button>
 
-      {/* Text / Edit input */}
+      {/* Text / Edit     input */}
       <div className="flex-1 min-w-0">
         {isEditing ? (
           <input
@@ -92,3 +92,9 @@ export default function TaskItem({ task, onDelete, onToggle, onEdit }) {
     </div>
   );
 }
+
+
+
+
+
+
