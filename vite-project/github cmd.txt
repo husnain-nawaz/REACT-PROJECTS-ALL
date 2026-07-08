@@ -1,0 +1,10 @@
+git init
+
+git add .
+
+git commit -m "Comments with new code update"
+
+git branch -M main
+
+git remote add origin https://github.com/husnain-nawaz/Currency-Converter.git
+git push -u origin main

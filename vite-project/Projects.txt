@@ -1,0 +1,21 @@
+Currency Converter
+Fetch exchange rates from an API
+Convert between currencies
+Practice: useState, useEffect, Fetch API
+Weather App
+Search weather by city
+Display temperature, humidity, wind, etc.
+Practice: API calls, forms, conditional rendering
+To-Do List
+Add, edit, delete, and mark tasks as completed
+Save tasks in localStorage
+Practice: state management, arrays, CRUD operations
+Recipe Finder
+Search recipes using a food API
+Display ingredients and instructions
+Practice: API integration, search functionality, component reuse
+Password Generator
+Generate random passwords
+Choose length, uppercase, lowercase, numbers, and symbols
+Copy password to clipboard
+Practice: forms, event handling, JavaScript logic
