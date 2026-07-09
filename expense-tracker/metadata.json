@@ -1,0 +1,8 @@
+{
+  "name": "Expense Tracker",
+  "description": "A modern, responsive, and professional Expense Tracker built with React and JavaScript, featuring balance charts, budget tracking, and categorizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
