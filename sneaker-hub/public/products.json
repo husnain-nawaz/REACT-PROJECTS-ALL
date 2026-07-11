@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Max Pulse",
+    "brand": "Nike",
+    "category": "Running",
+    "price": 150,
+    "rating": 4.8,
+    "reviews": 124,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=60",
+    "description": "The Nike Air Max Pulse pulls inspiration from the London music scene, bringing an underground touch to the iconic Air Max line. Its textile-wrapped midsole and point-loaded cushioning deliver a bouncy, clean ride."
+  },
+  {
+    "id": 2,
+    "name": "Adidas Ultraboost Light",
+    "brand": "Adidas",
+    "category": "Running",
+    "price": 190,
+    "rating": 4.7,
+    "reviews": 98,
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&auto=format&fit=crop&q=60",
+    "description": "Experience epic energy with the new Adidas Ultraboost Light, our lightest Ultraboost ever. The magic lies in the Light BOOST midsole, a new generation of Adidas BOOST with ultimate cushioning and responsiveness."
+  },
+  {
+    "id": 3,
+    "name": "Puma Smash V2 Classic",
+    "brand": "Puma",
+    "category": "Casual",
+    "price": 65,
+    "rating": 4.3,
+    "reviews": 210,
+    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&auto=format&fit=crop&q=60",
+    "description": "The Smash v2 Classic is the tennis-inspired classic shoe that will keep you looking sporty and fresh. With a clean leather upper and the signature Puma Formstrip, it is perfect for everyday street wear."
+  },
+  {
+    "id": 4,
+    "name": "New Balance 574 Core",
+    "brand": "New Balance",
+    "category": "Casual",
+    "price": 85,
+    "rating": 4.6,
+    "reviews": 345,
+    "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600&auto=format&fit=crop&q=60",
+    "description": "The New Balance 574 was built to be a reliable shoe that could do a lot of different things well. The retro style, premium materials, and ENCAP midsole cushioning make the 574 Core an all-time fan favorite."
+  },
+  {
+    "id": 5,
+    "name": "Converse Chuck Taylor All Star",
+    "brand": "Converse",
+    "category": "Casual",
+    "price": 60,
+    "rating": 4.9,
+    "reviews": 512,
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&auto=format&fit=crop&q=60",
+    "description": "Created in 1917, the Converse Chuck Taylor All Star sneaker is the original high-top basketball shoe. Its iconic silhouette, star-centered ankle patch, and vulcanized rubber sole are globally recognized symbols of self-expression."
+  },
+  {
+    "id": 6,
+    "name": "Nike Air Force 1 '07",
+    "brand": "Nike",
+    "category": "Casual",
+    "price": 115,
+    "rating": 4.9,
+    "reviews": 432,
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&auto=format&fit=crop&q=60",
+    "description": "The radiance lives on in the Nike Air Force 1 '07, the basketball original that puts a fresh spin on what you know best: durably stitched overlays, clean finishes, and the perfect amount of flash to make you shine."
+  },
+  {
+    "id": 7,
+    "name": "Adidas NMD R1 V3",
+    "brand": "Adidas",
+    "category": "Casual",
+    "price": 160,
+    "rating": 4.5,
+    "reviews": 85,
+    "image": "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=600&auto=format&fit=crop&q=60",
+    "description": "Take your style to the next level with the Adidas NMD R1 V3. Transparent details play with the classic tech-inspired look. The BOOST cushioning provides responsive comfort for non-stop city adventures."
+  },
+  {
+    "id": 8,
+    "name": "Puma RS-X Geek Sneakers",
+    "brand": "Puma",
+    "category": "Sports",
+    "price": 120,
+    "rating": 4.4,
+    "reviews": 64,
+    "image": "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?w=600&auto=format&fit=crop&q=60",
+    "description": "The RS-X is back. This future-retro silhouette made waves when it dropped in 2018, celebrated for its disruptive design, fresh material mixes, and bold colors. The RS-X Geek features a mesh upper with synthetic overlays."
+  },
+  {
+    "id": 9,
+    "name": "New Balance 990v6",
+    "brand": "New Balance",
+    "category": "Running",
+    "price": 200,
+    "rating": 4.8,
+    "reviews": 119,
+    "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600&auto=format&fit=crop&q=60",
+    "description": "The designers of the first 990 were tasked with creating the single best running shoe on the market. The Made in USA 990v6 embraces this mandate, combining modern FuelCell foam midsole cushioning with classic style."
+  },
+  {
+    "id": 10,
+    "name": "Converse One Star Pro",
+    "brand": "Converse",
+    "category": "Casual",
+    "price": 75,
+    "rating": 4.5,
+    "reviews": 76,
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&auto=format&fit=crop&q=60",
+    "description": "Built for skateboarding, the Converse One Star Pro elevates the 1974 classic with rubber-backed suede for maximum durability and CX foam cushioning for premium impact protection."
+  }
+]

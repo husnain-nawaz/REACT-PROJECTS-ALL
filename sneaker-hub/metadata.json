@@ -1,0 +1,6 @@
+{
+  "name": "Sneaker Hub",
+  "description": "A beginner-friendly, beautifully designed e-commerce platform for high-end sneakers featuring products from Nike, Adidas, Puma, New Balance, and Converse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
