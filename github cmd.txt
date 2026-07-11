@@ -4,3 +4,24 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/husnain-nawaz/REACT-PROJECTS-ALL.git
 git push -u origin main
+
+
+
+----------------------------------------------------
+
+
+--- folder name ma arrow tha fithub ma to main folderma ya command do rmeove krny ky liye ky wo subfolder differnt got nahi ha kun ky wo already pushed tah gothub ma to ham is sy bta rahy han Aisa nahi ha is ki purani git file remove kro or add kro 
+
+rmdir /s /q "folder-name\.git"
+git add sneaker-hub/
+git commit -m "Fix arrow folder and upload actual sneaker-hub files"
+git push origin sneaker
+
+
+
+
+
+
+
+
+
