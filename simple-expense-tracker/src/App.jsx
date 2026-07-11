@@ -43,8 +43,7 @@ export default function App() {
   // Derived state: filtered list based on category + search
   const filteredExpenses = expenses.filter((exp) => {
     const matchesCategory = filterCategory === "All" || exp.category === filterCategory;
-    const matchesSearch = exp.title
-      .toLowerCase()
+    const matchesSearch = exp.title.toLowerCase()
       .includes(searchTerm.toLowerCase());
     return matchesCategory && matchesSearch;
   });
@@ -54,8 +53,7 @@ export default function App() {
     .filter((e) => e.type === "income")
     .reduce((sum, e) => sum + Number(e.amount), 0);
 
-  const totalExpense = expenses
-    .filter((e) => e.type === "expense")
+  const totalExpense = expenses.filter((e) => e.type === "expense")
     .reduce((sum, e) => sum + Number(e.amount), 0);
 
   const balance = totalIncome - totalExpense;
